@@ -64,7 +64,7 @@ namespace PowerApps.Samples
 
             _unitGroupId = _serviceProxy.Create(newUnitGroup);
 
-            Console.WriteLine("Created {0}", newUnitGroup.Name);
+            //Console.WriteLine("Created {0}", newUnitGroup.Name);
 
             // retrieve the unit id.  
             QueryExpression unitQuery = new QueryExpression
